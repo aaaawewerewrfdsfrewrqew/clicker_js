@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Клікер</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="game">
+    <h1>Клікер</h1>
+
+    <div class="score">
+        Очки: <span id="score">0</span>
+    </div>
+
+    <button id="clickBtn">Клік!</button>
+
+    <div class="shop">
+        <h3>Магазин</h3>
+        <p>Клік +1 → +<span id="power">1</span></p>
+        <button id="upgradeBtn">
+            Купити апгрейд (ціна: <span id="price">10</span>)
+        </button>
+    </div>
+</div>
+
+<audio id="clickSound" src="click.mp3"></audio>
+
+<script src="main.js"></script>
+</body>
+</html>
